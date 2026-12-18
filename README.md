@@ -93,3 +93,5 @@ The tokens known as “Tao” or “Alpha Tao” associated with our subnet are 
 ITSAI TECHNOLOGIES - FZCO is not engaged in any securities offerings, investment schemes, or similar financial arrangements associated with Tao or Alpha Tao tokens. By accessing or using our website, you acknowledge and agree that any participation in token-related activities is entirely separate from our business operations. We expressly disclaim any and all claims related to securities, investments, or financial returns that may be associated with these tokens.
 
 Participation in any token-based or blockchain-related activities carries inherent risks. Users and investors are encouraged to conduct their own due diligence and seek independent financial or legal advice before engaging in such activities.
+
+**Last Updated:** 2026-12-18
